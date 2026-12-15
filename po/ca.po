@@ -9838,7 +9838,7 @@ msgstr ""
 "git fsck [--tags] [--root] [--unreachable] [--cache] [--no-reflogs]\n"
 "         [--[no-]full] [--strict] [--verbose] [--lost-found]\n"
 "         [--[no-]dangling] [--[no-]progress] [--connectivity-only]\n"
-"         [--[no-]name-objects] [<objecte>...]"
+"         [--[no-]name-objects] [--[no-]references] [<objecte>...]"
 
 #: builtin/fsck.c
 msgid "show unreachable objects"
